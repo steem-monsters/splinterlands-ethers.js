@@ -30,7 +30,7 @@
     "uglify-js": "3.19.3"
   },
   "engines": {
-    "node": ">=14.0.0"
+    "node": ">=20.19.0"
   },
   "ethereum": "donations.ethers.eth",
   "exports": {
