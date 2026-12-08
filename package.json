@@ -105,7 +105,7 @@
   "module": "./lib.esm/index.js",
   "name": "ethers",
   "publishConfig": {
-    "access": "public",
+    "registry": "https://npm.pkg.github.com",
     "tag": "latest"
   },
   "repository": {
@@ -128,7 +128,8 @@
     "test-browser": "node lib.esm/_admin/test-browser",
     "test-commonjs": "mocha --reporter ./reporter.cjs ./lib.commonjs/_tests/test-*.js",
     "test-coverage": "c8 -o output -r lcov -r text mocha --no-color --reporter ./reporter.cjs ./lib.esm/_tests/test-*.js | tee output/summary.txt",
-    "test-esm": "mocha --trace-warnings --reporter ./reporter.cjs ./lib.esm/_tests/test-*.js"
+    "test-esm": "mocha --trace-warnings --reporter ./reporter.cjs ./lib.esm/_tests/test-*.js",
+    "prepublishOnly": "npm ci && npm run build"
   },
   "sideEffects": false,
   "version": "6.18.0"
