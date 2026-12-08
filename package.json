@@ -103,7 +103,7 @@
   "license": "MIT",
   "main": "./lib.commonjs/index.js",
   "module": "./lib.esm/index.js",
-  "name": "ethers",
+  "name": "splinterlands-ethers",
   "publishConfig": {
     "registry": "https://npm.pkg.github.com",
     "tag": "latest"
